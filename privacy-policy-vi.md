@@ -1,6 +1,6 @@
 # Chính Sách Quyền Riêng Tư
 
-*Cập nhật lần cuối: 22 tháng 12, 2026*
+*Cập nhật lần cuối: 29 tháng 12, 2026*
 
 Chính sách quyền riêng tư này giải thích cách dữ liệu cá nhân được xử lý khi bạn sử dụng ứng dụng di động Lucky Decisions ("Ứng dụng").
 
@@ -82,7 +82,7 @@ Một số dịch vụ nêu trên xử lý dữ liệu bên ngoài Khu vực Kin
 
 ## Thời gian lưu trữ
 
-- **Dữ liệu đồng bộ hóa** — được lưu cho đến khi bạn xóa tài khoản.
+- **Dữ liệu đồng bộ hóa** — được lưu cho đến khi bạn xóa tài khoản. Dữ liệu này có thể vẫn còn trong các bản sao lưu được mã hóa thêm tối đa 7 ngày, sau đó sẽ tự động bị xóa.
 - **Báo cáo sự cố (Crashlytics)** — được Google lưu trong 90 ngày.
 - **Dữ liệu phân tích** — được lưu theo cài đặt lưu giữ của Google cho Firebase Analytics.
 - **Dữ liệu do các mạng quảng cáo và RevenueCat thu thập** — được lưu theo chính sách quyền riêng tư của họ.

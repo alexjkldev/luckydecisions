@@ -1,6 +1,6 @@
 # Privacybeleid
 
-*Laatst bijgewerkt: 22 december 2026*
+*Laatst bijgewerkt: 29 december 2026*
 
 Dit Privacybeleid legt uit hoe persoonsgegevens worden verwerkt wanneer u de mobiele app Lucky Decisions ("de App") gebruikt.
 
@@ -82,7 +82,7 @@ Sommige van de bovenstaande diensten verwerken gegevens buiten de Europese Econo
 
 ## Bewaartermijnen
 
-- **Synchronisatiegegevens** — bewaard totdat u uw account verwijdert.
+- **Synchronisatiegegevens** — bewaard totdat u uw account verwijdert. In versleutelde back-ups kunnen ze nog maximaal 7 dagen bewaard blijven, waarna ze automatisch worden verwijderd.
 - **Crashrapporten (Crashlytics)** — door Google 90 dagen bewaard.
 - **Analysegegevens** — bewaard volgens de bewaarinstellingen van Google voor Firebase Analytics.
 - **Gegevens verzameld door advertentienetwerken en RevenueCat** — bewaard volgens hun eigen privacybeleid.

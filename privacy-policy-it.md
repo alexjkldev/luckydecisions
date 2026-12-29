@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-*Ultimo aggiornamento: 22 dicembre 2026*
+*Ultimo aggiornamento: 29 dicembre 2026*
 
 La presente Informativa sulla privacy spiega come vengono trattati i dati personali quando utilizzi l'app mobile Lucky Decisions ("l'App").
 
@@ -82,7 +82,7 @@ Alcuni dei servizi sopra elencati trattano dati al di fuori dello Spazio economi
 
 ## Conservazione
 
-- **Dati della sincronizzazione** — conservati fino all'eliminazione del tuo account.
+- **Dati della sincronizzazione** — conservati fino all'eliminazione del tuo account. Possono rimanere nei backup crittografati per un massimo di altri 7 giorni, dopodiché vengono eliminati automaticamente.
 - **Report sugli arresti anomali (Crashlytics)** — conservati da Google per 90 giorni.
 - **Dati di analisi** — conservati secondo le impostazioni di conservazione di Google per Firebase Analytics.
 - **Dati raccolti dalle reti pubblicitarie e da RevenueCat** — conservati secondo le rispettive informative sulla privacy.

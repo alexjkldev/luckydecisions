@@ -1,6 +1,6 @@
 # Tietosuojakäytäntö
 
-*Päivitetty viimeksi: 22. joulukuuta 2026*
+*Päivitetty viimeksi: 29. joulukuuta 2026*
 
 Tämä tietosuojakäytäntö kertoo, miten henkilötietoja käsitellään, kun käytät Lucky Decisions -mobiilisovellusta ("Sovellus").
 
@@ -82,7 +82,7 @@ Osa edellä mainituista palveluista käsittelee tietoja Euroopan talousalueen ul
 
 ## Säilytysajat
 
-- **Synkronoinnin tiedot** — säilytetään, kunnes poistat tilisi.
+- **Synkronoinnin tiedot** — säilytetään, kunnes poistat tilisi. Ne voivat säilyä salatuissa varmuuskopioissa vielä enintään 7 päivää, minkä jälkeen ne poistetaan automaattisesti.
 - **Kaatumisraportit (Crashlytics)** — Google säilyttää 90 päivää.
 - **Analytiikkatiedot** — säilytetään Firebase Analyticsin säilytysasetusten mukaisesti.
 - **Mainosverkostojen ja RevenueCatin keräämät tiedot** — säilytetään niiden omien tietosuojakäytäntöjen mukaisesti.

@@ -1,6 +1,6 @@
 # Zásady ochrany osobných údajov
 
-*Posledná aktualizácia: 22. decembra 2026*
+*Posledná aktualizácia: 29. decembra 2026*
 
 Tieto Zásady ochrany osobných údajov vysvetľujú, ako sa spracúvajú osobné údaje pri používaní mobilnej aplikácie Lucky Decisions („Aplikácia").
 
@@ -82,7 +82,7 @@ Niektoré z uvedených služieb spracúvajú údaje mimo Európskeho hospodársk
 
 ## Doba uchovávania
 
-- **Údaje synchronizácie** — uchovávajú sa, kým nevymažete svoj účet.
+- **Údaje synchronizácie** — uchovávajú sa, kým nevymažete svoj účet. V šifrovaných zálohách môžu zostať ešte najviac 7 dní, potom sa automaticky vymažú.
 - **Správy o pádoch (Crashlytics)** — Google ich uchováva 90 dní.
 - **Analytické údaje** — uchovávajú sa podľa nastavení uchovávania Google pre Firebase Analytics.
 - **Údaje zbierané reklamnými sieťami a RevenueCat** — uchovávajú sa podľa ich vlastných zásad ochrany osobných údajov.

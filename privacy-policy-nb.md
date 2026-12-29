@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-*Sist oppdatert: 22. desember 2026*
+*Sist oppdatert: 29. desember 2026*
 
 Denne personvernerklæringen forklarer hvordan personopplysninger behandles når du bruker mobilappen Lucky Decisions ("Appen").
 
@@ -82,7 +82,7 @@ Noen av tjenestene over behandler data utenfor Det europeiske økonomiske samarb
 
 ## Lagringstid
 
-- **Synkroniseringsdata** — lagres til du sletter kontoen din.
+- **Synkroniseringsdata** — lagres til du sletter kontoen din. De kan bli liggende i krypterte sikkerhetskopier i opptil 7 dager til, og slettes deretter automatisk.
 - **Krasjrapporter (Crashlytics)** — lagres av Google i 90 dager.
 - **Analysedata** — lagres i samsvar med Googles lagringsinnstillinger for Firebase Analytics.
 - **Data som samles inn av annonsenettverk og RevenueCat** — lagres i samsvar med deres egne personvernerklæringer.

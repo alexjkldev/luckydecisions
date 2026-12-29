@@ -1,6 +1,6 @@
 # Datenschutzrichtlinie
 
-*Zuletzt aktualisiert: 22. Dezember 2026*
+*Zuletzt aktualisiert: 29. Dezember 2026*
 
 Diese Datenschutzrichtlinie erläutert, wie personenbezogene Daten verarbeitet werden, wenn Sie die mobile App Lucky Decisions („die App") nutzen.
 
@@ -82,7 +82,7 @@ Einige der oben genannten Dienste verarbeiten Daten außerhalb des Europäischen
 
 ## Speicherdauer
 
-- **Daten der Datensynchronisierung** — bis Sie Ihr Konto löschen.
+- **Daten der Datensynchronisierung** — bis Sie Ihr Konto löschen. In verschlüsselten Sicherungskopien können sie noch bis zu 7 weitere Tage gespeichert bleiben und werden danach automatisch gelöscht.
 - **Absturzberichte (Crashlytics)** — werden von Google 90 Tage gespeichert.
 - **Analysedaten** — werden gemäß den Aufbewahrungseinstellungen von Google für Firebase Analytics gespeichert.
 - **Von Werbenetzwerken und RevenueCat erhobene Daten** — werden gemäß deren eigenen Datenschutzerklärungen gespeichert.

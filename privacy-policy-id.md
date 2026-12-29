@@ -1,6 +1,6 @@
 # Kebijakan Privasi
 
-*Terakhir diperbarui: 22 Desember 2026*
+*Terakhir diperbarui: 29 Desember 2026*
 
 Kebijakan Privasi ini menjelaskan bagaimana data pribadi diproses saat Anda menggunakan aplikasi seluler Lucky Decisions ("Aplikasi").
 
@@ -82,7 +82,7 @@ Beberapa layanan di atas memproses data di luar Wilayah Ekonomi Eropa, khususnya
 
 ## Masa Penyimpanan
 
-- **Data sinkronisasi** — disimpan hingga Anda menghapus akun.
+- **Data sinkronisasi** — disimpan hingga Anda menghapus akun. Data ini mungkin tetap ada dalam cadangan terenkripsi hingga 7 hari lagi, lalu dihapus secara otomatis.
 - **Laporan crash (Crashlytics)** — disimpan oleh Google selama 90 hari.
 - **Data analitik** — disimpan sesuai pengaturan penyimpanan Google untuk Firebase Analytics.
 - **Data yang dikumpulkan oleh jaringan iklan dan RevenueCat** — disimpan sesuai kebijakan privasi masing-masing.

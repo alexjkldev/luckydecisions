@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 22, 2026*
+*Last updated: December 29, 2026*
 
 This Privacy Policy explains how personal data is processed when you use the Lucky Decisions mobile app ("the App").
 
@@ -82,7 +82,7 @@ Some of the services above process data outside the European Economic Area, in p
 
 ## Retention
 
-- **Data Sync data** — kept until you delete your account.
+- **Data Sync data** — kept until you delete your account. They may remain in encrypted backups for up to 7 more days, after which they are deleted automatically.
 - **Crash reports (Crashlytics)** — retained by Google for 90 days.
 - **Analytics data** — retained according to Google's retention settings for Firebase Analytics.
 - **Data collected by ad networks and RevenueCat** — retained according to their own privacy policies.

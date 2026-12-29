@@ -1,6 +1,6 @@
 # Account Deletion — Lucky Decisions
 
-*Last updated: June 30, 2026*
+*Last updated: December 29, 2026*
 
 You can delete your Lucky Decisions cloud account and all associated data at any time.
 
@@ -12,7 +12,7 @@ You can delete your Lucky Decisions cloud account and all associated data at any
 4. Tap **Delete Account**
 5. Confirm the deletion
 
-All your cloud data will be permanently deleted immediately.
+Your account and your cloud data are deleted immediately. Copies may remain in encrypted backups for up to 7 more days, after which they are deleted automatically.
 
 ## What gets deleted
 

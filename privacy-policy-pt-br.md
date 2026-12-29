@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*Última atualização: 22 de dezembro de 2026*
+*Última atualização: 29 de dezembro de 2026*
 
 Esta Política de Privacidade explica como os dados pessoais são tratados quando você usa o aplicativo móvel Lucky Decisions ("o App").
 
@@ -82,7 +82,7 @@ Alguns dos serviços acima tratam dados fora do Espaço Econômico Europeu, em e
 
 ## Prazos de retenção
 
-- **Dados de sincronização** — mantidos até você excluir sua conta.
+- **Dados de sincronização** — mantidos até você excluir sua conta. Eles podem permanecer em backups criptografados por até mais 7 dias e depois são excluídos automaticamente.
 - **Relatórios de falhas (Crashlytics)** — mantidos pelo Google por 90 dias.
 - **Dados de análise** — mantidos de acordo com as configurações de retenção do Google para o Firebase Analytics.
 - **Dados coletados pelas redes de anúncios e pela RevenueCat** — mantidos de acordo com as respectivas políticas de privacidade.

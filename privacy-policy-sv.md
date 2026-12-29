@@ -1,6 +1,6 @@
 # Integritetspolicy
 
-*Senast uppdaterad: 22 december 2026*
+*Senast uppdaterad: 29 december 2026*
 
 Denna integritetspolicy förklarar hur personuppgifter behandlas när du använder mobilappen Lucky Decisions ("Appen").
 
@@ -82,7 +82,7 @@ Vissa av tjänsterna ovan behandlar uppgifter utanför Europeiska ekonomiska sam
 
 ## Lagringstid
 
-- **Synkroniseringsdata** — sparas tills du raderar ditt konto.
+- **Synkroniseringsdata** — sparas tills du raderar ditt konto. De kan finnas kvar i krypterade säkerhetskopior i upp till 7 dagar till och raderas därefter automatiskt.
 - **Kraschrapporter (Crashlytics)** — sparas av Google i 90 dagar.
 - **Analysdata** — sparas enligt Googles lagringsinställningar för Firebase Analytics.
 - **Uppgifter som samlas in av annonsnätverk och RevenueCat** — sparas enligt deras egna integritetspolicyer.

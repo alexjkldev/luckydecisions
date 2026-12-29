@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*Son güncelleme: 22 Aralık 2026*
+*Son güncelleme: 29 Aralık 2026*
 
 Bu Gizlilik Politikası, Lucky Decisions mobil uygulamasını ("Uygulama") kullandığınızda kişisel verilerin nasıl işlendiğini açıklar.
 
@@ -82,7 +82,7 @@ Yukarıdaki hizmetlerin bazıları verileri Avrupa Ekonomik Alanı dışında, �
 
 ## Saklama Süreleri
 
-- **Senkronizasyon verileri** — hesabınızı silene kadar saklanır.
+- **Senkronizasyon verileri** — hesabınızı silene kadar saklanır. Şifrelenmiş yedeklerde en fazla 7 gün daha kalabilir, ardından otomatik olarak silinir.
 - **Çökme raporları (Crashlytics)** — Google tarafından 90 gün saklanır.
 - **Analiz verileri** — Google'ın Firebase Analytics saklama ayarlarına göre saklanır.
 - **Reklam ağları ve RevenueCat tarafından toplanan veriler** — kendi gizlilik politikalarına göre saklanır.

@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 22 décembre 2026*
+*Dernière mise à jour : 29 décembre 2026*
 
 La présente Politique de confidentialité explique comment les données personnelles sont traitées lorsque vous utilisez l'application mobile Lucky Decisions (« l'Application »).
 
@@ -82,7 +82,7 @@ Certains des services ci-dessus traitent des données en dehors de l'Espace éco
 
 ## Durées de conservation
 
-- **Données de synchronisation** — conservées jusqu'à la suppression de votre compte.
+- **Données de synchronisation** — conservées jusqu'à la suppression de votre compte. Elles peuvent subsister dans des sauvegardes chiffrées pendant 7 jours supplémentaires au maximum, puis sont supprimées automatiquement.
 - **Rapports de plantage (Crashlytics)** — conservés par Google pendant 90 jours.
 - **Données d'analyse** — conservées selon les paramètres de conservation de Google pour Firebase Analytics.
 - **Données collectées par les réseaux publicitaires et RevenueCat** — conservées conformément à leurs propres politiques de confidentialité.
